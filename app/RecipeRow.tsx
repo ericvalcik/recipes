@@ -41,7 +41,12 @@ function fmtTimer(s: number) {
 
 function findIngredient(ings: Ingredient[], key: string): Ingredient | null {
   const k = key.toLowerCase().trim();
-  return ings.find((i) => i.name.toLowerCase().includes(k)) ?? null;
+  return (
+    ings.find((i) => {
+      const blob = (i.name + " " + (i.note ?? "")).toLowerCase();
+      return blob.includes(k);
+    }) ?? null
+  );
 }
 
 function StepBody({
