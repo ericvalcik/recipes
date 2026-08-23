@@ -270,4 +270,65 @@ export const RECIPES: Recipe[] = [
     notes:
       "Cream behavior: 12% smetana ke vaření splits if boiled hard — keep it at a gentle simmer. If it goes grainy, pull off heat and whisk in a splash of cold pasta water to bring it back. Pasta water: don't skip reserving it — it fixes any clumping or tight sauce. Sauce note: 200ml is on the lighter side for 2 portions; next time bump to 300ml + 80g parmesan for saucier results. Optional wine: splash ~30ml dry white into the pan before the cream and let it cook off 30 seconds for a brighter sauce.",
   },
+  {
+    id: "05",
+    no: "005",
+    title: "Taco-Stuffed Sweet Potato",
+    blurb:
+      "Roasted sweet potato halves mashed in their skins and loaded with taco beef, melted cheese, pico de gallo, and avocado.",
+    category: "MAINS / STUFFED POTATO",
+    cuisine: "MX",
+    time: 50,
+    difficulty: "EASY",
+    baseServings: 2,
+    weight: 250,
+    weightUnit: "g",
+    ingredients: [
+      { qty: 1, unit: "", name: "sweet potato", note: "large" },
+      { qty: 1, unit: "tbsp", name: "olive oil" },
+      { qty: 0.5, unit: "tsp", name: "salt" },
+      { qty: 0.5, unit: "tsp", name: "black pepper" },
+      { qty: 250, unit: "g", name: "ground beef" },
+      { qty: 1, unit: "tbsp", name: "taco seasoning" },
+      {
+        qty: 60,
+        unit: "g",
+        name: "shredded cheese",
+        note: "Monterey Jack or mozzarella",
+      },
+      {
+        qty: 150,
+        unit: "g",
+        name: "pico de gallo",
+        note: "tomato, red onion, jalapeño, cilantro, lime",
+      },
+      { qty: 1, unit: "", name: "avocado, sliced" },
+    ],
+    steps: [
+      {
+        text: "PREHEAT & PREP. Heat the oven to 200°C / 400°F on conventional top/bottom heat (180°C fan is fine too). Halve the {sweet potato} lengthwise, rub the cut faces with {olive oil}, and season with {salt} and {black pepper}.",
+        timer: 600,
+      },
+      {
+        text: "ROAST CUT-SIDE DOWN. Lay the halves cut-side down on a parchment-lined tray and roast on the lower-middle rack for 40–45 minutes, until caramelized and fork-tender. The cut faces need direct contact with the hot tray — this is what builds the crust, so don't roast them face-up.",
+        timer: 2550,
+      },
+      {
+        text: "BROWN THE BEEF. Meanwhile, brown {ground beef} in a pan over medium-high heat, breaking it up as it cooks. Stir in {taco seasoning} with a splash of water and simmer until glossy and clinging to the meat, about 8 minutes in total.",
+        timer: 480,
+      },
+      {
+        text: "MASH IN THE SKIN. Flip the halves cut-side up. Mash the flesh inside the skin with a fork, keeping the skin intact so each half holds together as a bowl.",
+      },
+      {
+        text: "CHEESE, THEN BEEF. Scatter {shredded cheese} over the hot mash so it melts in, then spoon the beef on top. For a proper melt, slide them back into the oven for 3–4 minutes.",
+        timer: 210,
+      },
+      {
+        text: "FINISH & SERVE. Top with {pico de gallo} and fanned {avocado}. Serve immediately, while the skins are still crisp.",
+      },
+    ],
+    notes:
+      "Cut-side down is the whole trick — that direct contact with the tray is what caramelizes the flesh, so don't skip it, and keep the tray on the lower-middle rack so the faces sit close to the bottom heat. Sour cream or a lime crema on top works well. On fan/convection at 180°C things move a little faster, so check for fork-tenderness at 35 minutes. The beef quantity and seasoning are estimates — the source only shows the browned crumble, so season to taste.",
+  },
 ];
